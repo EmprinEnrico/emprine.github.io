@@ -52,9 +52,21 @@
             <h2 class="section-title reveal">Professional Path</h2>
             
             <div class="experience-showcase reveal">
+                <div class="exp-card-large clickable" onclick="openModal('modal-marinemax')">
+                    <div class="exp-content">
+                        <img src="assets/marinemax_logo.webp" alt="MarineMax" class="exp-logo-large">
+                        <div class="exp-details">
+                            <span class="date">Mar 2026 — Aug 2026 · Monte Carlo</span>
+                            <h3>Technology Developer Intern · MarineMax</h3>
+                            <p>Built AI tools for yacht data matching and a serverless document conversion app.</p>
+                            <span class="btn-text">View More <span class="arrow">→</span></span>
+                        </div>
+                    </div>
+                </div>
+
                 <div class="exp-card-large clickable" onclick="openModal('modal-got')">
                     <div class="exp-content">
-                        <img src="assets/got_image.jpg" alt="Grand Orange" class="exp-logo-large">
+                        <img src="assets/grand_orange_home.webp" alt="Grand Orange de Turin bottle" class="exp-logo-large bottle-photo">
                         <div class="exp-details">
                             <span class="date">Jan 2024 — Ongoing</span>
                             <h3>Partner @ Grand Orange de Turin</h3>
@@ -87,11 +99,51 @@
         </div>
     </section>
 
+    <aside class="education-strip" aria-label="Education">
+        <div class="container education-inner">
+            <p class="education-intro">Engineering, technology, management</p>
+            <div class="education-items">
+                <div class="education-item">
+                    <span>IE University · 2026–2028</span>
+                    <strong>Dual degree in Management and Computer Science &amp; Business Technology</strong>
+                </div>
+                <div class="education-item">
+                    <span>Politecnico di Torino · completed 2026</span>
+                    <strong>BSc in Physical Engineering</strong>
+                </div>
+            </div>
+        </div>
+    </aside>
+
     <section id="projects" class="section-gray">
         <div class="container">
             <span class="section-label">02. Portfolio</span>
             <h2 class="section-title reveal">Collaborations & Solo Ventures</h2>
             <div class="project-grid-premium">
+                <div class="project-item clickable reveal" onclick="openModal('modal-artificialflows')">
+                    <div class="project-visual">
+                        <img src="assets/artificialflows_mark.png" alt="ArtificialFlows logo" class="contain">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-cat">Startup · In progress</span>
+                        <h3>ArtificialFlows</h3>
+                        <p>Helping small and medium-sized businesses connect their tools and automate everyday processes with AI.</p>
+                        <span class="btn-text">View More <span class="arrow">→</span></span>
+                    </div>
+                </div>
+
+                <div class="project-item clickable reveal" onclick="openModal('modal-sprint')">
+                    <div class="project-visual">
+                        <img src="assets/startupsprint_2026.webp" alt="Team presenting at IE Startup Sprint 2026">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-cat">Entrepreneurship · Top 10</span>
+                        <h3>IE Startup Sprint</h3>
+                        <p>Turned an idea into a startup pitch with a team in 48 hours, earning a Top 10 place.</p>
+                        <span class="btn-text">View More <span class="arrow">→</span></span>
+                    </div>
+                </div>
+
                 
                 <div class="project-item clickable reveal" onclick="openModal('modal-angular')">
                     <div class="project-visual">
@@ -100,7 +152,7 @@
                     <div class="project-info">
                         <span class="project-cat">Full-Stack Solution</span>
                         <h3>Objective Tracker</h3>
-                        <p>Building a system to turn passive flow into intentional discipline.</p>
+                        <p>Developing a system to help people turn long-term goals into intentional action.</p>
                         <span class="btn-text">View More <span class="arrow">→</span></span>
                     </div>
                 </div>
@@ -187,7 +239,7 @@
     <footer class="footer-premium">
         <div class="container footer-content reveal">
             <div class="footer-top">
-                <h2 class="footer-quote">"Only luck can lead us to do what the mind has never seen."</h2>
+                <h2 class="footer-quote">"Only God can lead us to do what the mind has never seen."</h2>
             </div>
             <div class="footer-bottom">
                 <div class="footer-brand">
@@ -217,6 +269,17 @@
         </div>
     </template>
 
+    <template id="content-marinemax">
+        <h2>MarineMax</h2>
+        <p class="tag">Technology Developer Intern · Mar–Aug 2026 · Monte Carlo</p>
+        <div class="modal-body">
+            <h3>AI data matching</h3>
+            <p>Built a system to find duplicate entries across more than 15,000 yacht records using language models and statistical scoring. A Python and JavaScript review tool let people verify matches before merging, bringing final accuracy to 99%.</p>
+            <h3>Serverless document conversion</h3>
+            <p>Developed a document-to-PDF app on Azure Functions with automated deployment through GitHub Actions.</p>
+        </div>
+    </template>
+
     <template id="content-jeunesse">
         <h2>Network Builder Seller</h2>
         <p class="tag">Strategic Sales (2017-2021)</p>
@@ -229,10 +292,14 @@
         <h2>Grand Orange de Turin</h2>
         <p class="tag">Partner & IT Operations</p>
         <div class="modal-body">
-            <h3>The Role</h3>
-            <p>Involved in high-level strategic decision-making and interdepartmental coordination.</p>
-            <h3>The Responsibility</h3>
-            <p>Directly responsible for IT operations and the digital infrastructure of the firm.</p>
+            <img class="grand-orange-photo" src="assets/got_image.jpg" alt="Grand Orange de Turin artwork">
+            <p>Grand Orange de Turin revives a historic Turin citrus liqueur recipe. The product combines aged brandy with citrus distillates and is presented as both a digestif and a cocktail ingredient.</p>
+            <h3>My role</h3>
+            <p>I contribute to strategic decisions and coordinate IT operations and the brand’s digital infrastructure.</p>
+            <div class="modal-footer-cta">
+                <a href="https://grandorangedeturin.it/en" target="_blank" rel="noopener noreferrer" class="btn-orange">Website <span class="arrow">→</span></a>
+                <a href="https://www.instagram.com/grandorangedeturin/" target="_blank" rel="noopener noreferrer" class="btn-orange">Instagram <span class="arrow">→</span></a>
+            </div>
         </div>
     </template>
 
@@ -240,22 +307,24 @@
         <h2>ExMaH University Team</h2>
         <p class="tag">Hardware Developer & Animator</p>
         <div class="modal-body">
-            <h3>The Problem</h3>
-            <p>Bridging the gap between fundamental natural laws and concrete real-world systems.</p>
-            <h3>The Work</h3>
-            <p>Engineered sensor interfaces for Mbed boards using C and developed 3D animations for interactivity.</p>
+            <p>ExMaH is a multidisciplinary student team at Politecnico di Torino that worked on a 3D-printed prosthetic hand controlled through muscle signals.</p>
+            <h3>My contribution</h3>
+            <p>I developed sensor interfaces for Mbed boards in C and created 3D animations to present the prosthetic-arm project.</p>
+            <div class="modal-footer-cta">
+                <a href="https://www.instagram.com/exmah_polito/" target="_blank" rel="noopener noreferrer" class="btn-orange">ExMaH on Instagram <span class="arrow">→</span></a>
+            </div>
         </div>
     </template>
 
     <template id="content-angular">
         <h2>Angular Objective Tracker</h2>
-        <p class="tag">Full-Stack extracurricular project</p>
+        <p class="tag">Full-Stack extracurricular project · In development</p>
         <div class="modal-body">
             <h3>The Concept</h3>
-            <p>Designed to solve the problem of passivity by helping users structure and achieve long-term objectives through intentional discipline.</p>
+            <p>A work in progress to help people define long-term objectives and keep their day-to-day actions connected to them.</p>
             
             <h3>The Tech</h3>
-            <p>A full-stack application developed using the Angular framework.</p>
+            <p>Being developed as a full-stack Angular application. The linked project page shows the current work.</p>
             
             <div class="modal-footer-cta">
                 <a href="https://emprinenrico.github.io/app-scout/" target="_blank" class="btn-orange">
@@ -269,10 +338,34 @@
         <h2>Driving Innovation Hackathon</h2>
         <p class="tag">Top 5 Finish | Bocconi University</p>
         <div class="modal-body">
-            <h3>The Challenge</h3>
-            <p>Developing an innovative solution for the automotive tech sector in a high-pressure environment.</p>
-            <h3>The Result</h3>
-            <p>Led a multidisciplinary team to a Top 5 finish among competitors.</p>
+            <h3>Renovatech concept</h3>
+            <p>Our multidisciplinary team proposed an adaptive windshield that could darken selected areas when direct light reached a driver’s or passenger’s eyes. The pitch combined eye tracking, exterior cameras and switchable glass to address glare while preserving visibility.</p>
+            <h3>My contribution and result</h3>
+            <p>As the team’s Physics Engineering member, I helped shape the technical proposal and led the team through the pitch. We finished in the Top 5.</p>
+        </div>
+    </template>
+
+    <template id="content-sprint">
+        <h2>IE Startup Sprint</h2>
+        <p class="tag">Top 10 Startup · October 2026</p>
+        <div class="modal-body">
+            <p>In 48 hours, my team and I developed ONVRA, a pitch for a land-planning optimization tool. The concept combines land, regulatory and environmental inputs to explore possible master-plan layouts and rank them by value. Working across disciplines, we turned the idea into a startup pitch and placed in the Top 10.</p>
+            <img class="sprint-certificate" src="assets/top10.webp" alt="IE Startup Sprint Top 10 certificate awarded to Enrico Emprin">
+            <div class="modal-footer-cta">
+                <a href="assets/onvra_pitch_deck.html" target="_blank" rel="noopener noreferrer" class="btn-orange">View ONVRA pitch deck <span class="arrow">→</span></a>
+            </div>
+        </div>
+    </template>
+
+    <template id="content-artificialflows">
+        <h2>ArtificialFlows</h2>
+        <p class="tag">Automation architect · Startup in progress</p>
+        <div class="modal-body">
+            <p>With my team, I help small and medium-sized businesses digitize processes, connect the tools they already use, and reduce repetitive work with targeted automation and AI.</p>
+            <p>My role is to turn a business process into a reliable system that the team can use day to day.</p>
+            <div class="modal-footer-cta">
+                <a href="https://artificialflows.com/" target="_blank" rel="noopener noreferrer" class="btn-orange">Visit ArtificialFlows <span class="arrow">→</span></a>
+            </div>
         </div>
     </template>
 
@@ -372,7 +465,7 @@
             progressBar.style.width = ((scrolled / scrollable) * 100) + '%';
 
             // 2. Hero Image Zoom
-            const ratio = 1 - (heroImage.getBoundingClientRect().top / startPos);
+            const ratio = scrolled / (startPos * 0.8);
             heroImage.style.setProperty('--zoom', 1 + Math.max(0, Math.min(ratio, 1)) * 0.5);
         });
     </script>

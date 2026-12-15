@@ -59,7 +59,7 @@ body { background-color: var(--white); color: var(--text-dark); font-family: 'In
 
 .hero-image { 
     display: block; width: 100%; max-width: 420px; 
-    transform-origin: top left;
+    transform-origin: center top;
     transform: scale(var(--zoom, 1.5)); 
     transition: transform 0.1s linear, 0.5s; /* Kept both transitions from original */
     will-change: transform;
@@ -87,6 +87,7 @@ body { background-color: var(--white); color: var(--text-dark); font-family: 'In
 
 .exp-content { display: flex; align-items: center; gap: 40px; }
 .exp-logo-large { width: 300px; height: 300px; object-fit: contain; border-radius: 10px; }
+.bottle-photo { object-fit: cover; object-position: center 55%; }
 .exp-details h3 { font-size: 28px; margin: 10px 0; }
 .date { color: var(--accent); font-weight: 700; font-size: 12px; text-transform: uppercase; }
 
@@ -103,6 +104,15 @@ body { background-color: var(--white); color: var(--text-dark); font-family: 'In
 .exp-header-small { display: flex; align-items: center; gap: 15px; margin-bottom: 15px; }
 .icon-box { width: 45px; height: 45px; background: var(--bg-gray); color: white; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-weight: bold; margin-bottom: 15px; }
 .exp-logo-sm { width: 45px; margin-bottom: 15px; }
+
+/* Education */
+.education-strip { border-top: 1px solid var(--bg-light); padding: 34px 0; }
+.education-inner { display: flex; align-items: center; justify-content: space-between; gap: 30px; }
+.education-intro { max-width: 220px; color: var(--accent); font-size: 15px; font-weight: 700; }
+.education-items { display: flex; flex-wrap: wrap; gap: 24px 48px; }
+.education-item { display: flex; flex-direction: column; max-width: 310px; padding-left: 18px; border-left: 2px solid var(--orange); }
+.education-item span { color: var(--accent); font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; }
+.education-item strong { font-size: 15px; font-weight: 600; }
 
 /* =========================================
    PROJECTS / PORTFOLIO
@@ -138,6 +148,7 @@ body { background-color: var(--white); color: var(--text-dark); font-family: 'In
 /* About me section*/
 
 .modal-footer-cta { margin-top: 40px; padding-top: 30px; border-top: 1px solid var(--bg-light); text-align: center; }
+.modal-footer-cta a + a { margin-left: 12px; }
 .modal-footer-cta .btn-orange { display: inline-flex; align-items: center; gap: 10px; padding: 15px 35px; font-size: 16px; letter-spacing: 0.5px; }
 .modal-footer-cta .btn-orange:hover { background-color: var(--text-dark); transform: translateY(-3px); box-shadow: 0 10px 20px rgba(1, 0, 26, 0.15); }
 
@@ -166,6 +177,8 @@ body { background-color: var(--white); color: var(--text-dark); font-family: 'In
 }
 .modal-overlay.active { opacity: 1; visibility: visible; }
 .modal-container { background: var(--white); width: 90%; max-width: 800px; padding: 60px; border-radius: 4px; position: relative; max-height: 85vh; overflow-y: auto; }
+.grand-orange-photo { display: block; width: 100%; height: auto; margin-bottom: 24px; border-radius: 4px; }
+.sprint-certificate { display: block; width: 100%; max-width: 520px; height: auto; margin: 24px auto 0; }
 .close-btn { position: absolute; top: 20px; right: 25px; font-size: 40px; background: none; border: none; cursor: pointer; }
 
 /* =========================================
@@ -173,6 +186,7 @@ body { background-color: var(--white); color: var(--text-dark); font-family: 'In
    ========================================= */
 @media (max-width: 900px) {
     .hero-container, .exp-content, .footer-bottom { flex-direction: column; text-align: center; }
+    .education-inner { align-items: flex-start; flex-direction: column; gap: 20px; }
     .exp-grid-secondary { grid-template-columns: 1fr; }
     .hero-text h1, .section-title, .footer-quote { font-size: 36px; }
     .footer-meta { text-align: center; margin-top: 40px; }
